@@ -20,7 +20,7 @@ const PUBLICATIONS = [
 		authors:
 			"Huajin Chen, Tianxiao Chen, Ke Jin, Wenzhe Ouyang✉, Jiming Chen, Qi Ye",
 		image: "./images/iros.png",
-		conference: "IEEE/RSJ International Conference on Intelligent Robots and Systems(IROS 2026) ✉ Corresponding author",
+		conference: "IEEE/RSJ International Conference on Intelligent Robots and Systems(IROS 2026) \n ✉ Corresponding author",
 		links: {
 		    paper: "https://openreview.net/pdf?id=TNFP55k6zu",
 		//   code is coming soon: "Coming Soon",
