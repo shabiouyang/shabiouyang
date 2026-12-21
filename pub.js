@@ -3,6 +3,32 @@
 const PUBLICATIONS = [
 		{
 		title:
+			"Touch-HOI: Active Tactile 3D Reconstruction from Hand–Object Interactions",
+		authors:
+			"Wenzhe Ouyang, Minghao Han, Jiming Chen, Qi Ye",
+		image: "./images/iclr.png",
+		conference: "International Conference on Learning Representations(ICLR 2027)",
+		// links: {
+		//   paper: "Coming Soon",
+		//   code is coming soon: "Coming Soon",
+		// },
+		badges: [],
+	},
+	{
+		title:
+			"QTac: Quantitative Robotic Grasping with Tactile Sensing",
+		authors:
+			"Huajin Chen, Tianxiao Chen, Ke Jin, Wenzhe Ouyang, Jiming Chen, Qi Ye",
+		image: "./images/iros.png",
+		conference: "IEEE/RSJ International Conference on Intelligent Robots and Systems(IROS 2026)",
+		// links: {
+		//   paper: "Coming Soon",
+		//   code is coming soon: "Coming Soon",
+		// },
+		badges: [],
+	},
+		{
+		title:
 			"RFMPose: Generative Category-level Object Pose Estimation via Riemannian Flow Matching",
 		authors:
 			"Wenzhe Ouyang, Qi Ye, Jinghua Wang, Zenglin Xu, Jiming Chen",
