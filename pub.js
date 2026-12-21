@@ -1,7 +1,7 @@
 // Modify the `PUBLICATIONS` object
 
 const PUBLICATIONS = [
-		{
+	{
 		title:
 			"Touch-HOI: Active Tactile 3D Reconstruction from Hand–Object Interactions",
 		authors:
@@ -27,7 +27,7 @@ const PUBLICATIONS = [
 		},
 		badges: [],
 	},
-		{
+	{
 		title:
 			"RFMPose: Generative Category-level Object Pose Estimation via Riemannian Flow Matching",
 		authors:
@@ -40,7 +40,7 @@ const PUBLICATIONS = [
 		// },
 		badges: [],
 	},
-	 {
+	{
 		title:
 			"LinkOcc: 3D Semantic Occupancy Prediction with Temporal Association",
 		authors:
