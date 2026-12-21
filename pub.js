@@ -8,10 +8,10 @@ const PUBLICATIONS = [
 			"Wenzhe Ouyang, Minghao Han, Jiming Chen, Qi Ye",
 		image: "./images/iclr.png",
 		conference: "International Conference on Learning Representations(ICLR 2027)",
-		// links: {
-		//   paper: "Coming Soon",
+		links: {
+		     paper: "https://openreview.net/pdf?id=MwakiUGn1f",
 		//   code is coming soon: "Coming Soon",
-		// },
+		},
 		badges: [],
 	},
 	{
@@ -21,10 +21,10 @@ const PUBLICATIONS = [
 			"Huajin Chen, Tianxiao Chen, Ke Jin, Wenzhe Ouyang, Jiming Chen, Qi Ye",
 		image: "./images/iros.png",
 		conference: "IEEE/RSJ International Conference on Intelligent Robots and Systems(IROS 2026)",
-		// links: {
-		//   paper: "Coming Soon",
+		links: {
+		     paper: "https://openreview.net/pdf?id=TNFP55k6zu",
 		//   code is coming soon: "Coming Soon",
-		// },
+		},
 		badges: [],
 	},
 		{
