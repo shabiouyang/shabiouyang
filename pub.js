@@ -137,6 +137,7 @@ const PUBLICATIONS = [
 ];
 
 const HIGHLIGHT_NAME = "wenzhe ouyang";
+const HIGHLIGHT_NAME = "wenzhe ouyang✉";
 
 // Do not touch the code below
 
