@@ -20,8 +20,7 @@ const PUBLICATIONS = [
 		authors:
 			"Huajin Chen, Tianxiao Chen, Ke Jin, Wenzhe Ouyang✉, Jiming Chen, Qi Ye",
 		image: "./images/iros.png",
-		conference: `IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026)
-		✉ Corresponding author`,
+		conference: 'IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS 2026) <br><span style="font-style: normal;">✉ Corresponding author</span>',
 		links: {
 		    paper: "https://openreview.net/pdf?id=TNFP55k6zu",
 		//   code is coming soon: "Coming Soon",
@@ -138,7 +137,6 @@ const PUBLICATIONS = [
 ];
 
 const HIGHLIGHT_NAME = "wenzhe ouyang";
-const HIGHLIGHT_NAME = "wenzhe ouyang✉";
 
 // Do not touch the code below
 
@@ -176,7 +174,7 @@ function createContentCell({ title, authors, conference, links, badges }) {
 	titleElem.textContent = title;
 	const authorsElem = createAuthorElement(authors);
 	const conferenceElem = document.createElement("em");
-	conferenceElem.textContent = conference;
+	conferenceElem.innerHTML = conference;
 	const badgesElem = createBadgesElement(badges);
 	const linksElem = createLinksElement(links);
 	const elements = [
@@ -200,7 +198,7 @@ function createAuthorElement(authors) {
 	const frag = document.createDocumentFragment();
 	const elements = authors.split(/[,;]/g).map((author) => {
 		const authorText = author.trim();
-		if (authorText.toLowerCase() === HIGHLIGHT_NAME) {
+		if (authorText.toLowerCase().includes(HIGHLIGHT_NAME)) {
 			const authorElem = document.createElement("strong");
 			authorElem.textContent = authorText;
 			return authorElem;
